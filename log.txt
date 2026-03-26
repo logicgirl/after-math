@@ -1,0 +1,10 @@
+[2025-12-23 12:56:56] === executeFileFromPath Started ===
+[2025-12-23 12:56:56] Input path: /data/user/0/pdf.reader.pdf.viewer.all.document.reader.office.viewer/files/SDOC-4F74B3C823F37E652471758858C1EA20-12-23-SI.
+[2025-12-23 12:56:56] Is other file: false
+[2025-12-23 12:56:56] File object created: /data/user/0/pdf.reader.pdf.viewer.all.document.reader.office.viewer/files/SDOC-4F74B3C823F37E652471758858C1EA20-12-23-SI.
+[2025-12-23 12:56:56] Created MyFilesModel in executeFileFromPath: name=SDOC-4F74B3C823F37E652471758858C1EA20-12-23-SI., path=/data/user/0/pdf.reader.pdf.viewer.all.document.reader.office.viewer/files/SDOC-4F74B3C823F37E652471758858C1EA20-12-23-SI., size=687104
+[2026-03-13 10:26:58] === executeFileFromPath Started ===
+[2026-03-13 10:26:58] Input path: /storage/emulated/0/Download/Exam.Environment_1.7.5_i386.AppImage
+[2026-03-13 10:26:58] Is other file: false
+[2026-03-13 10:26:58] File object created: /storage/emulated/0/Download/Exam.Environment_1.7.5_i386.AppImage
+[2026-03-13 10:26:58] Created MyFilesModel in executeFileFromPath: name=Exam.Environment_1.7.5_i386.AppImage, path=/storage/emulated/0/Download/Exam.Environment_1.7.5_i386.AppImage, size=118312312
